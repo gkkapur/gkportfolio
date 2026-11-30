@@ -70,6 +70,7 @@ export const researchContent = `
     <div class="project-body"><div class="tags"><span>Machine learning</span><span>Data analysis</span><span>Summer research</span></div>
       <h2>Experimenting with Unsupervised Machine Learning Algorithms</h2>
       <p class="project-summary">Exploring how the choices we make in clustering shape the patterns we see in data.</p>
+      <p><strong>currently building:</strong> KNN model for dance genre classification</p>
       <aside class="mentor-note"><span class="eyebrow">A summer of learning</span><h3>With gratitude to <a href="https://anassebari.com" target="_blank" rel="noopener">Dr. Anasse Bari</a>.</h3><p>I completed this research over the summer under the supervision of Dr. Anasse Bari of New York University. I’m deeply grateful for the opportunity to learn from him and explore machine learning through hands-on research. His guidance made this a meaningful part of my growth as a student and researcher.</p></aside>
       <div class="ml-overview"><h3>Finding structure in the data.</h3><p>My paper examines clustering methods and related machine learning approaches, then applies K-means to a customer segmentation dataset of 200 people. I explored how adding age as a feature, changing the number of clusters, comparing distance measures, and using K-means++ initialization affected the resulting groups.</p></div>
       <p class="research-question"><strong>My Research Question:</strong> How do feature selection and parameter choices affect the patterns identified by clustering?</p>
