@@ -24,7 +24,7 @@ export const researchContent = `
     <div class="research-intro-layout">
       <div class="research-intro-copy">
         <h2 id="research-heading" class="page-title">My Research<br><span class="serif">Journey</span></h2>
-        <div class="page-index"><a href="#project-01">01 — Robotics & culture ↓</a><a href="#project-02">02 — Machine learning ↓</a></div>
+        <div class="page-index"><a href="#project-01">01 — Robotics & culture ↓</a><a href="#project-02">02 — Machine learning ↓</a><a href="#project-03">03 — Dance genre classification ↓</a></div>
       </div>
       <div class="research-photos" aria-label="Photos from the Terra North Jersey STEM Fair">
         <figure class="research-photo presentation"><a href="${asset('tnjsf-award-presentation.webp')}" target="_blank" rel="noopener" aria-label="Open the TNJSF award presentation photo"><img draggable="false" src="${asset('tnjsf-award-presentation.webp')}" alt="A student shaking hands with a presenter on the TNJSF awards stage" width="1070" height="1426" decoding="async"></a></figure>
@@ -70,10 +70,17 @@ export const researchContent = `
     <div class="project-body"><div class="tags"><span>Machine learning</span><span>Data analysis</span><span>Summer research</span></div>
       <h2>Experimenting with Unsupervised Machine Learning Algorithms</h2>
       <p class="project-summary">Exploring how the choices we make in clustering shape the patterns we see in data.</p>
-      <p><strong>currently building:</strong> KNN model for dance genre classification</p>
       <aside class="mentor-note"><span class="eyebrow">A summer of learning</span><h3>With gratitude to <a href="https://anassebari.com" target="_blank" rel="noopener">Dr. Anasse Bari</a>.</h3><p>I completed this research over the summer under the supervision of Dr. Anasse Bari of New York University. I’m deeply grateful for the opportunity to learn from him and explore machine learning through hands-on research. His guidance made this a meaningful part of my growth as a student and researcher.</p></aside>
       <div class="ml-overview"><h3>Finding structure in the data.</h3><p>My paper examines clustering methods and related machine learning approaches, then applies K-means to a customer segmentation dataset of 200 people. I explored how adding age as a feature, changing the number of clusters, comparing distance measures, and using K-means++ initialization affected the resulting groups.</p></div>
       <p class="research-question"><strong>My Research Question:</strong> How do feature selection and parameter choices affect the patterns identified by clustering?</p>
       <div class="project-documents">${documentReader('Machine learning research paper', 'machine-learning-paper.pdf', 'Experimenting with Unsupervised Machine Learning Algorithms · Supervised by Dr. Anasse Bari.', true)}</div>
+    </div>
+  </section>
+
+  <section id="project-03" class="section project reveal" aria-labelledby="project-03-title">
+    <div class="project-number">03<span>Machine learning</span></div>
+    <div class="project-body">
+      <span class="eyebrow">Currently building</span>
+      <h2 id="project-03-title">KNN model for dance genre classification</h2>
     </div>
   </section>`;
