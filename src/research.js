@@ -80,7 +80,6 @@ export const researchContent = `
   <section id="project-03" class="section project reveal" aria-labelledby="project-03-title">
     <div class="project-number">03<span>Machine learning</span></div>
     <div class="project-body">
-      <span class="eyebrow">Currently building</span>
-      <h2 id="project-03-title">KNN model for dance genre classification</h2>
+      <h2 id="project-03-title">Currently building: KNN model for dance genre classification</h2>
     </div>
   </section>`;
